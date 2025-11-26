@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us</title>
+    <!-- Link the separated CSS file -->
+    <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <!-- Added Back to Home button -->
+            <!-- Back to Home button moved into the contact form actions -->
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Contact Us</h1>
+            <p>Have a question or need support? Send us a message and we’ll get back to you as soon as we can.</p>
+        </section>
+
+        <section class="contact-grid">
+            <div class="contact-info">
+                <h2>Get in touch</h2>
+                <ul class="info-list">
+                    <li>
+                        <strong>Email:</strong>
+                        <a href="mailto:support@example.com">support@example.com</a>
+                    </li>
+                    <li>
+                        <strong>Phone:</strong>
+                        <a href="tel:+1234567890">+1 (234) 567-890</a>
+                    </li>
+                    <li>
+                        <strong>Address:</strong>
+                        1234 Main Street, Suite 100<br />
+                        City, State 12345
+                    </li>
+                    <li>
+                        <strong>Hours:</strong>
+                        Mon–Fri, 9:00 AM – 5:00 PM
+                    </li>
+                </ul>
+
+                <div class="socials" aria-label="Social links">
+                    <a class="socials__link" href="#" aria-label="Visit our Twitter">Twitter</a>
+                    <a class="socials__link" href="#" aria-label="Visit our Facebook">Facebook</a>
+                    <a class="socials__link" href="#" aria-label="Visit our LinkedIn">LinkedIn</a>
+                </div>
+            </div>
+              <footer class="site-footer">
+        <div class="container">
+        </div>
+    </footer>
+
+    <script>
+        // Simple script to keep the footer year current
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
